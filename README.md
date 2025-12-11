@@ -88,3 +88,4 @@ MIT License - free for personal and commercial use.
 - [Solana Docs](https://docs.solana.com)
 - [Anchor Framework](https://www.anchor-lang.com)
 - [Wallet Adapter](https://github.com/solana-labs/wallet-adapter)
+# solana-coinflip-template
