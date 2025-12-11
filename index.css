@@ -1,0 +1,29 @@
+/* Base styles */
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: #020617;
+  color: #f0fdf4;
+}
+
+/* Custom utility for 3D coin */
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Animations */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
